@@ -33,7 +33,7 @@
     font-family: var(--serif-cn), var(--serif-en);
     color: var(--fg);
     background: var(--bg);
-    line-height: 1.8;
+    line-height: 1.65;
     min-height: 100vh;
   }
 
@@ -122,7 +122,7 @@
     margin-top: 1.2rem;
     font-size: 0.88rem;
     color: var(--fg-secondary);
-    line-height: 1.9;
+    line-height: 1.7;
   }
 
   .divider {
@@ -148,7 +148,7 @@
   .bio {
     font-size: 0.92rem;
     color: var(--fg-secondary);
-    line-height: 2;
+    line-height: 1.75;
   }
 
   .bio a {
@@ -334,7 +334,7 @@
     margin: 1.3rem 0 1.1rem;
     text-wrap: balance;
     font-size: 0.98rem;
-    line-height: 1.8;
+    line-height: 1.65;
     color: var(--fg);
     letter-spacing: 0.02em;
   }
@@ -402,7 +402,7 @@
   .cst-pos {
     margin-top: 0.4rem;
     font-size: 0.8rem;
-    line-height: 1.8;
+    line-height: 1.65;
     color: var(--fg-secondary);
     flex: 1;
   }
@@ -437,7 +437,7 @@
     text-align: center;
     text-wrap: balance;
     font-size: 0.8rem;
-    line-height: 2.1;
+    line-height: 1.85;
     color: var(--fg-secondary);
   }
 
@@ -459,9 +459,28 @@
   }
 
   .news-list li {
-    margin-bottom: 0.55rem;
-    line-height: 1.7;
+    margin-bottom: 0.3rem;
+    line-height: 1.55;
   }
+
+  .news-fold summary {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    color: var(--fg-muted);
+    cursor: pointer;
+    list-style: none;
+    margin-top: 0.2rem;
+    transition: color 0.2s;
+  }
+
+  .news-fold summary::-webkit-details-marker { display: none; }
+  .news-fold summary::before { content: '+ '; }
+  .news-fold[open] summary::before { content: '\2212  '; }
+  .news-fold summary:hover { color: var(--accent); }
+  .news-fold .news-list { margin-top: 0.3rem; }
+
+  .visits { margin-top: 0.3rem; }
+  .visits .num { color: var(--fg-secondary); }
 
   .news-date {
     font-family: var(--mono);
@@ -476,9 +495,9 @@
   .pub-list { list-style: none; }
 
   .pub-item {
-    margin-bottom: 1.3rem;
+    margin-bottom: 0.85rem;
     font-size: 0.88rem;
-    line-height: 1.85;
+    line-height: 1.55;
     color: var(--fg-secondary);
   }
 
@@ -521,7 +540,7 @@
     text-underline-offset: 2px;
   }
 
-  .pub-links { margin-top: 0.2rem; }
+  .pub-links { margin-top: 0.05rem; }
 
   .pub-links a {
     font-family: var(--mono);
@@ -539,7 +558,7 @@
     font-size: 0.72rem;
     color: var(--fg-muted);
     letter-spacing: 0.1em;
-    margin: 1.5rem 0 0.8rem;
+    margin: 1.2rem 0 0.6rem;
     opacity: 0.7;
   }
 
@@ -748,13 +767,18 @@
       <li><span class="news-date">2026.05</span> <span data-lang="zh">入选中国人工智能学会第二届“清源学者”</span><span data-lang="en">Selected as a CAAI Qingyuan Scholar</span></li>
       <li><span class="news-date">2026.01</span> <span data-lang="zh">获 2025 中国电子学会科技进步奖 <strong>一等奖</strong></span><span data-lang="en">Received <strong>First Prize</strong> of CIE Science and Technology Progress Award 2025</span></li>
       <li><span class="news-date">2025.12</span> <span data-lang="zh">Long-window Anchoring 入选 AAAI 2026 <strong>Oral</strong></span><span data-lang="en">Long-window Anchoring selected as AAAI 2026 <strong>Oral</strong></span></li>
-      <li><span class="news-date">2025.11</span> <span data-lang="zh">GeoNum 被 AAAI 2026 录用</span><span data-lang="en">GeoNum accepted by AAAI 2026</span></li>
-      <li><span class="news-date">2025.05</span> <span data-lang="zh">OmniArch 被 ICML 2025 录用</span><span data-lang="en">OmniArch accepted by ICML 2025</span></li>
-      <li><span class="news-date">2025.04</span> <span data-lang="zh">FreqMoE 被 IJCAI 2025 录用</span><span data-lang="en">FreqMoE accepted by IJCAI 2025</span></li>
-      <li><span class="news-date">2025.03</span> <span data-lang="zh">Galaxy Walker 入选 CVPR 2025 <strong>Highlight</strong></span><span data-lang="en">Galaxy Walker selected as CVPR 2025 <strong>Highlight</strong></span></li>
-      <li><span class="news-date">2024.07</span> <span data-lang="zh">IJCAI 2024 三维车辆气动阻力预测竞赛 决赛入围</span><span data-lang="en">Finalist in IJCAI 2024 Aerodynamic Drag Prediction Contest</span></li>
-      <li><span class="news-date">2024.01</span> <span data-lang="zh">第九届中国"互联网+"创新创业大赛 全国银奖</span><span data-lang="en">National Silver Award, 9th China "Internet+" Innovation Competition</span></li>
     </ul>
+    <details class="news-fold">
+      <summary><span data-lang="zh">更早 6 条</span><span data-lang="en">6 earlier</span></summary>
+      <ul class="news-list">
+        <li><span class="news-date">2025.11</span> <span data-lang="zh">GeoNum 被 AAAI 2026 录用</span><span data-lang="en">GeoNum accepted by AAAI 2026</span></li>
+        <li><span class="news-date">2025.05</span> <span data-lang="zh">OmniArch 被 ICML 2025 录用</span><span data-lang="en">OmniArch accepted by ICML 2025</span></li>
+        <li><span class="news-date">2025.04</span> <span data-lang="zh">FreqMoE 被 IJCAI 2025 录用</span><span data-lang="en">FreqMoE accepted by IJCAI 2025</span></li>
+        <li><span class="news-date">2025.03</span> <span data-lang="zh">Galaxy Walker 入选 CVPR 2025 <strong>Highlight</strong></span><span data-lang="en">Galaxy Walker selected as CVPR 2025 <strong>Highlight</strong></span></li>
+        <li><span class="news-date">2024.07</span> <span data-lang="zh">IJCAI 2024 三维车辆气动阻力预测竞赛 决赛入围</span><span data-lang="en">Finalist in IJCAI 2024 Aerodynamic Drag Prediction Contest</span></li>
+        <li><span class="news-date">2024.01</span> <span data-lang="zh">第九届中国"互联网+"创新创业大赛 全国银奖</span><span data-lang="en">National Silver Award, 9th China "Internet+" Innovation Competition</span></li>
+      </ul>
+    </details>
   </div>
 
   <div class="section">
@@ -913,8 +937,12 @@
   </div>
 
   <footer>
-    <span data-lang="zh">更新于 2026.09 · 托管于 Cloudflare Pages</span>
-    <span data-lang="en">last updated: 2026.09 · hosted on Cloudflare Pages</span>
+    <span data-lang="zh">更新于 2026.11 · 托管于 Cloudflare Pages</span>
+    <span data-lang="en">last updated: 2026.11 · hosted on Cloudflare Pages</span>
+    <div class="visits"><span id="busuanzi_container_site_pv" style="display:none">
+      <span data-lang="zh">访问 <span class="num" id="busuanzi_value_site_pv"></span> 次 · 访客 <span class="num" id="busuanzi_value_site_uv"></span> 人</span>
+      <span data-lang="en"><span class="num" id="busuanzi_value_site_pv_en"></span> views · <span class="num" id="busuanzi_value_site_uv_en"></span> visitors</span>
+    </span></div>
   </footer>
 
 </div>
@@ -949,6 +977,20 @@ function revealEmail(e) {
   el.onclick = null;
   window.location.href = el.href;
 }
+</script>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+// 不蒜子只填一组 id，英文版从中文版抄数字
+(function () {
+  var n = 0, t = setInterval(function () {
+    var pv = document.getElementById('busuanzi_value_site_pv'), uv = document.getElementById('busuanzi_value_site_uv');
+    if (pv && pv.textContent) {
+      document.getElementById('busuanzi_value_site_pv_en').textContent = pv.textContent;
+      document.getElementById('busuanzi_value_site_uv_en').textContent = uv.textContent;
+      clearInterval(t);
+    } else if (++n > 40) clearInterval(t);
+  }, 250);
+})();
 </script>
 
 </body>
